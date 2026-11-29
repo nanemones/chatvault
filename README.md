@@ -4,7 +4,8 @@ Export your **ChatGPT, Claude, Gemini, and NotebookLM** conversations into clean
 
 > **Zero servers. Zero tracking. No monthly subscription trap.**
 
-[![Download v1.0.0](https://img.shields.io/badge/Download-v1.0.0_ZIP-6366f1?style=for-the-badge)](https://github.com/nanemones/chatvault/releases/latest)
+[![Install on Firefox](https://img.shields.io/badge/Firefox_Add--ons-Install_Free-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://addons.mozilla.org/addon/chatvault-ai-exporter/)
+[![Download v1.0.0](https://img.shields.io/badge/Chrome_ZIP-v1.0.0-6366f1?style=for-the-badge)](https://github.com/nanemones/chatvault/releases/latest)
 [![Get ChatVault Pro](https://img.shields.io/badge/ChatVault_Pro-$9.99_One--Time-8b5cf6?style=for-the-badge)](https://nicolastic1642.gumroad.com/l/chatvault-pro)
 
 ---
